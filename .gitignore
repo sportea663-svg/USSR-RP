@@ -1,0 +1,90 @@
+# SA-MP/CRMP Server Files
+*.amx
+*.pwn
+*.o
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+bin/
+obj/
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.project
+.classpath
+.c9/
+*.VC.db
+*.VC.VC.opendb
+.DS_Store
+
+# OS specific files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Dependencies
+node_modules/
+vendor/
+packages/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Server specific
+scriptfiles/*.tmp
+scriptfiles/*.log
+npc_records.txt
+ban_list.txt
+players.ini
+vehicles.ini
+houses.ini
+businesses.ini
+
+# Crash dumps
+*.dmp
+*.mdmp
+
+# Cache files
+.cache/
+*.cache
+
+# Lock files (optional - uncomment if needed)
+# package-lock.json
+# composer.lock
+
+# IntelliJ
+*.iml
+*.iws
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Vagrant
+.vagrant/
